@@ -7,16 +7,16 @@
       {
         "file_id": "post-preview-1",
         "type": "image",
-        "thumb": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85",
+        "thumb": "https://raw.githubusercontent.com/VLM-LK/Thumb/main/data/thumbs/thumb_1798126120844.jpg",
         "duration": null,
         "size": 0
       },
       {
-        "file_id": "post-preview-2",
-        "type": "video",
-        "thumb": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85",
-        "duration": 42,
-        "size": 52428800
+        "file_id": "post-preview-3",
+        "type": "image",
+        "thumb": "https://raw.githubusercontent.com/VLM-LK/Thumb/main/data/thumbs/thumb_1798126366064.jpg",
+        "duration": null,
+        "size": 0
       }
     ],
     "thumb": "https://raw.githubusercontent.com/VLM-LK/Thumb/main/data/thumbs/thumb_1798126120844.jpg",
