@@ -4,9 +4,9 @@
       "id": "aluthleak",
       "title": "VLM Bot",
       "description": "This is the currently running working file share bot VLM.",
-      "thumb": "https://images.unsplash.com/photo-1611746872915-64382b5c76da?w=900&q=85",
-      "username": "aluthleak",
-      "bot_link": "https://t.me/aluthleak",
+      "thumb": "https://raw.githubusercontent.com/VLM-LK/Thumb/main/data/thumbs/thumb_1798205079998.jpg",
+      "username": "aluthleakbot",
+      "bot_link": "https://t.me/aluthleakbot",
       "category": "Utility Bot",
       "label": "BOT",
       "labels": ["Telegram", "Automation", "18+", "Share"],
@@ -14,8 +14,8 @@
       "users_label": "TG",
       "created": "2026-12-24",
       "files": [
-        {"type": "image", "thumb": "https://images.unsplash.com/photo-1611746872915-64382b5c76da?w=900&q=85", "size": 0},
-        {"type": "image", "thumb": "https://images.unsplash.com/photo-1557200134-90327ee9fafa?w=900&q=85", "size": 0}
+        {"type": "image", "thumb": "https://raw.githubusercontent.com/VLM-LK/Thumb/main/data/thumbs/thumb_1798205079998.jpg", "size": 0},
+        {"type": "image", "thumb": "https://raw.githubusercontent.com/VLM-LK/Thumb/main/data/thumbs/thumb_1798205084361.jpg", "size": 0}
       ],
       "published": true
     }
