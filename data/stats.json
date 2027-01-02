@@ -1,24 +1,24 @@
 {
-  "totalCollections": 269,
-  "totalFiles": 1258,
-  "totalVideos": 1013,
-  "totalImages": 245,
+  "totalCollections": 270,
+  "totalFiles": 1268,
+  "totalVideos": 1022,
+  "totalImages": 246,
   "totalOthers": 0,
-  "totalSize": 25552933777,
-  "totalVideoDuration": 148412,
-  "averageFilesPerCollection": 4.68,
+  "totalSize": 32792742744,
+  "totalVideoDuration": 161522,
+  "averageFilesPerCollection": 4.7,
   "gender": {
-    "0": 267,
+    "0": 268,
     "1": 1,
     "3": 1
   },
   "regions": {
-    "sl": 269
+    "sl": 270
   },
   "pages": 14,
-  "lastUpdated": "2027-01-02T09:36:58.198Z",
-  "totalSizeMB": 24369.18,
-  "totalSizeGB": 23.798,
-  "totalVideoDurationMinutes": 2474,
-  "totalVideoDurationHours": 41.23
+  "lastUpdated": "2027-01-02T09:41:57.955Z",
+  "totalSizeMB": 31273.6,
+  "totalSizeGB": 30.541,
+  "totalVideoDurationMinutes": 2692,
+  "totalVideoDurationHours": 44.87
 }
